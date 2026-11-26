@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mustafa Antelawala – SOC Analyst</title>
+<meta name="description" content="Mustafa Antelawala is an L2 SOC Analyst working with SIEM, detection engineering and incident response.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#E8EDF2; --panel:#F7F9FB; --ink:#16233B; --muted:#51607A; --line:#C5CFDB;
+  --cobalt:#2748D8; --amber:#C77A00; --green:#1E7A4F; --red:#B3261E;
+  --head:'Sora',system-ui,sans-serif; --body:'Source Serif 4',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--body)}
+a{color:var(--cobalt)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-family:var(--head);font-size:15px}
+nav .name{font-weight:700;text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--cobalt)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:56px 0 72px}
+h1{font:700 clamp(2.2rem,5vw,3.6rem)/1.08 var(--head);margin:0 0 20px;letter-spacing:-.02em}
+.lede{color:var(--muted);max-width:34em;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font:600 15px var(--head);padding:12px 20px;border-radius:8px;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* triage queue */
+.queue{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 1px 0 var(--line)}
+.queue h2{font:600 15px var(--head);margin:0 0 4px}
+.queue p.sub{margin:0 0 14px;font-size:15px;color:var(--muted)}
+.alert{border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:8px;padding:10px 12px;margin-bottom:10px;background:#fff}
+.alert.high{border-left-color:var(--red)}
+.alert strong{font:600 14px var(--head);display:block}
+.alert span.d{font-size:14px;color:var(--muted);display:block;margin:2px 0 8px;line-height:1.45}
+.alert button{font:600 13px var(--head);padding:6px 10px;border-radius:6px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;margin-right:6px}
+.alert button:hover{background:var(--ink);color:#fff}
+.alert.done{opacity:.85;border-left-color:var(--green)}
+.alert.wrong{border-left-color:var(--red);background:#FBEDEB}
+.verdict{font-size:14px;margin-top:4px}
+.score{font:600 14px var(--head);margin-top:6px}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2.sec{font:700 1.7rem var(--head);margin:0 0 24px;letter-spacing:-.01em}
+.about{max-width:40em}
+.job{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:0 0 28px;margin-bottom:28px;border-bottom:1px dashed var(--line)}
+.job:last-child{border:0;margin:0;padding:0}
+.when{font:600 14px var(--head);color:var(--muted)}
+.job h3{font:600 1.1rem var(--head);margin:0}
+.job .org{color:var(--cobalt);font-style:italic;margin:0 0 8px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.box h3{font:600 1rem var(--head);margin:0 0 8px}
+.box p{margin:0;font-size:16px;color:var(--muted)}
+.proj{border-radius:10px}
+.proj:nth-child(2){border-radius:4px}
+.certs{columns:2;gap:32px;padding-left:20px;margin:0}
+.certs li{margin-bottom:8px;break-inside:avoid}
+.contact p{max-width:34em}
+footer{padding:32px 0 48px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:32px;padding:32px 0 48px}
+  .job{grid-template-columns:1fr;gap:6px}
+  .certs{columns:1}
+  nav ul{gap:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="name" href="#top">Mustafa Antelawala</a>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <h1>I read thousands of alerts a day, so the real threats don't get lost.</h1>
+      <p class="lede">I'm Mustafa, an L2 SOC Analyst based in Vadodara. I investigate alerts, write detection rules that cut noise, and escalate real incidents inside SLA.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="Resume_Mustafa_Antelawala.pdf">Download resume</a>
+      </div>
+    </div>
+
+    <aside class="queue" aria-labelledby="qt">
+      <h2 id="qt">Try a quick triage</h2>
+      <p class="sub">Three alerts just landed. Decide what to do with each.</p>
+      <div id="alerts"></div>
+      <div class="score" id="score" aria-live="polite"></div>
+    </aside>
+  </header>
+
+  <section id="about">
+    <h2 class="sec">About</h2>
+    <div class="about">
+      <p>I work in security operations: monitoring events, correlating logs from firewalls, endpoints and cloud, and working out what actually happened. I spent a year at TechOwl InfoSec running FortiSIEM for enterprise clients, and I'm now an L2 analyst at The Godhra Urban Coop Bank.</p>
+      <p>I care most about signal quality. A good detection rule fires when it should, and stays quiet when it shouldn't.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 class="sec">Experience</h2>
+    <div class="job">
+      <div class="when">Jun 2026 – now</div>
+      <div>
+        <h3>L2 SOC Analyst (Internship)</h3>
+        <p class="org">The Godhra Urban Coop Bank Ltd</p>
+        <ul><li>Second-level analysis and escalation of security alerts in a banking environment.</li></ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">May 2025 – May 2026<br>Surat</div>
+      <div>
+        <h3>SOC Analyst Intern</h3>
+        <p class="org">TechOwl InfoSec Pvt. Ltd.</p>
+        <ul>
+          <li>Monitored 5,000+ daily security events in FortiSIEM across enterprise environments.</li>
+          <li>Triaged 50+ alerts a day, separating true positives from false positives.</li>
+          <li>Wrote and tuned detection rules (100+ created) to raise alert accuracy and cut noise.</li>
+          <li>Correlated firewall, endpoint and network logs to spot suspicious activity.</li>
+          <li>Ran root cause analysis on incidents to find attack vectors and impact.</li>
+          <li>Escalated critical threats within defined SLA timelines.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Aug 2024</div>
+      <div>
+        <h3>Student Intern</h3>
+        <p class="org">ShadowFox</p>
+        <ul>
+          <li>Ran penetration tests and vulnerability assessments with Burp Suite, Metasploit and Nmap.</li>
+          <li>Enumerated web directories with Gobuster and achieved privilege escalation on Windows machines.</li>
+          <li>Analysed Wireshark captures to find network anomalies.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="sec">Skills</h2>
+    <div class="grid">
+      <div class="box"><h3>Detection and response</h3><p>SIEM correlation, alert triage, incident response, threat hunting, false positive reduction, MITRE ATT&amp;CK.</p></div>
+      <div class="box"><h3>Security tools</h3><p>FortiSIEM, Wazuh, Trend Micro XDR, CrowdStrike Falcon, FortiGate, SonicWall, Wireshark, Nmap, Burp Suite, Metasploit.</p></div>
+      <div class="box"><h3>Cloud and systems</h3><p>AWS (EC2, IAM, S3, VPC), CloudTrail log analysis, Linux, Windows.</p></div>
+      <div class="box"><h3>Networking</h3><p>TCP/IP, DNS, HTTP/HTTPS, firewall management, packet analysis, network monitoring.</p></div>
+      <div class="box"><h3>Programming</h3><p>Python, C.</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="sec">Projects</h2>
+    <div class="grid">
+      <div class="box proj"><h3>Antivirus using YARA rules</h3><p>A malware detection system that combines signature-based and heuristic techniques, with YARA rules for threat detection.</p></div>
+      <div class="box proj"><h3>SOC environment simulation</h3><p>A Wazuh SIEM lab. I installed an agent on my own Windows machine, forwarded its logs, and monitored the alerts it raised.</p></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="sec">Education and certifications</h2>
+    <p><strong>B.Tech, Computer Science Engineering (Cyber Security)</strong>, Parul University, Vadodara. 2022 – 2026. CGPA 7.38.</p>
+    <ul class="certs">
+      <li>Certified Network Security Practitioner (CNSP), The SecOps Group, Dec 2025</li>
+      <li>Cisco CCNA: Introduction to Networks</li>
+      <li>Cisco CCNA: Switching, Routing &amp; Wireless Essentials</li>
+      <li>Cisco CCNA: Enterprise Networking, Security &amp; Automation</li>
+      <li>Cisco: Introduction to Cybersecurity</li>
+      <li>Forage: Data Analysis Job Simulation</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="sec">Contact</h2>
+    <p>Hiring for a SOC or detection role, or want to talk security? Email is the fastest way to reach me.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:mustafaantelawala@gmail.com">mustafaantelawala@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/mustafa-antelawala/">LinkedIn</a>
+      <a class="btn" href="https://github.com/MustafaAntelawala">GitHub</a>
+    </div>
+  </section>
+
+  <footer>© <span id="yr">2026</span> Mustafa Antelawala. Vadodara, Gujarat, India.</footer>
+</div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+(function(){
+  var data = [
+    {t:'Impossible travel: sign-in from two countries in 9 minutes', d:'Admin account, VPN login from Mumbai then from a foreign IP. MFA was approved both times.', high:true, ans:'escalate',
+     ok:'Good call. Two distant locations in minutes plus approved MFA suggests a hijacked session. Escalate and reset.', no:'Risky to close this. Impossible travel with MFA approvals often means token theft.'},
+    {t:'Vulnerability scanner hit 400 ports on the web server', d:'Source IP is the internal scanner, and the scan matches the weekly scheduled window.', ans:'close',
+     ok:'Right. Known scanner, scheduled window. Close it, and tune the rule to exclude that source.', no:'That is the approved weekly scan. Escalating it just adds noise.'},
+    {t:'PowerShell with encoded command spawned by a Word document', d:'Finance workstation. Child process then contacted a newly registered domain.', high:true, ans:'escalate',
+     ok:'Correct. Office spawning encoded PowerShell is a classic macro attack chain. Isolate the host.', no:'This chain (Office, encoded PowerShell, new domain) is a strong true positive.'}
+  ];
+  var box = document.getElementById('alerts'), score = document.getElementById('score');
+  var answered = 0, correct = 0;
+  data.forEach(function(a, i){
+    var el = document.createElement('div');
+    el.className = 'alert' + (a.high ? ' high' : '');
+    el.innerHTML = '<strong></strong><span class="d"></span>' +
+      '<button type="button" data-a="escalate">Escalate</button>' +
+      '<button type="button" data-a="close">Close as false positive</button>' +
+      '<div class="verdict" aria-live="polite"></div>';
+    el.querySelector('strong').textContent = a.t;
+    el.querySelector('.d').textContent = a.d;
+    el.addEventListener('click', function(e){
+      var b = e.target.closest('button'); if(!b || el.dataset.done) return;
+      el.dataset.done = 1;
+      var right = b.dataset.a === a.ans;
+      answered++; if(right) correct++;
+      el.classList.add(right ? 'done' : 'wrong');
+      el.querySelectorAll('button').forEach(function(x){ x.disabled = true; });
+      el.querySelector('.verdict').textContent = right ? a.ok : a.no;
+      if(answered === data.length){
+        score.textContent = 'You got ' + correct + ' of ' + data.length + ' right.' + (correct === data.length ? ' Want to join my team?' : '');
+      }
+    });
+    box.appendChild(el);
+  });
+})();
+</script>
+</body>
+</html>
